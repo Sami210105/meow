@@ -1,7 +1,7 @@
 [project]
 name = "meow"
 version = "0.1.0"
-description = "Add your description here"
+description = "Production audio pipeline and audio research infrastructure"
 readme = "README.md"
 authors = [
     { name = "Ojas", email = "OjasD025@gmail.com" }
@@ -10,13 +10,40 @@ requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.148.0",
     "librosa>=1.0.0",
-    "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "openai>=3.35.1",
     "pipecat-ai[kokoro,moonshine,openai,silero,webrtc]>=1.13.0",
     "python-dotenv>=1.2.4",
     "soundfile>=0.13.1",
     "uvicorn>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "commitizen>=4.21.1",
+    "deptry>=0.25.1",
+    "flake8>=7.5.0",
+    "flake8-sections>=0.2.1",
+    "hypothesis>=6.170.15",
+    "prek>=0.6.2",
+    "pytest>=9.0",
+    "pytest-cov>=6.0",
+    "ruff>=0.17.8",
+    "skylos>=5.13.0",
+    "ty>=1.5.0",
+]
+research = [
+    "datasets[audio]>=5.2.0",
+    "matplotlib>=3.11.2",
+    "nemo-toolkit[asr]>=2.5.0",
+    "requests>=2.32.0",
+    "scipy>=1.15.0",
+    "sherpa-onnx>=2.0.4",
+    "soxr>=0.5.0",
+    "sounddevice>=0.5.6",
+    "torch>=2.9.0",
+    "tqdm>=4.67.0",
+    "transformers>=4.50.0",
 ]
 
 [project.scripts]
