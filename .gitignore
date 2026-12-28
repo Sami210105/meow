@@ -28,3 +28,4 @@ htmlcov/
 .ruff_cache/
 .pytest_cache/
 .ty_cache/
+.impeccable/
